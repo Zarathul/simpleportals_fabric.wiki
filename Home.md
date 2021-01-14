@@ -47,3 +47,4 @@ As stated before, the 4 corner blocks represent the portals address. The order o
 By default using a portal costs 1 power and portals can store up to 64 power. Both values can be changed in the config. Power is added to the portal by throwing in a power item (ender pearls by default). To visualize a portals current power level or for automation purposes replace a portal frame with a power gauge and place a comparator next to it. This works the same as with a chest. The redstone signal strength is based on the power stored.
 
 ![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/simpleportalspower.png)
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/powergauge.png)

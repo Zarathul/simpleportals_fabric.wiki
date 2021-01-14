@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Zarathul/mcmodwikis/master/simpleportals/simpleportalsbanner.png?token=ABPRMTEBSNEZHZRVKJTUTG3AABCMM)
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/simpleportalsbanner.png)
 
 Simple Portals is a mod that adds constructable portals that allow intra- and interdimensional travel between them as long as they have the same address.
 

@@ -39,6 +39,9 @@ The portal is constructed similar to the nether portal. It needs to be rectangul
 
 As stated before, the 4 corner blocks represent the portals address. The order of the corner blocks does not matter. The address only consists of the types of the corner blocks and their count. For example diamond blocks on the left and gold blocks on the right is the same as gold blocks on the left and diamond blocks on the right or any other order of 2 diamond and 2 gold blocks. Meta data of blocks is also considered, so using differently colored wool will yield different addresses. If more than 2 portals share the same address a random destination portal is chosen. If there is not enough room around a portal for the player to fit in, that portal is not considered a valid destination.
 
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/simpleportalsaddresses1.png)
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/simpleportalsaddresses2.png)
+
 ## Power system
 
 By default using a portal costs 1 power and portals can store up to 64 power. Both values can be changed in the config. Power is added to the portal by throwing in a power item (ender pearls by default). To visualize a portals current power level or for automation purposes replace a portal frame with a power gauge and place a comparator next to it. This works the same as with a chest. The redstone signal strength is based on the power stored.

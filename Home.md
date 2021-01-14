@@ -8,6 +8,7 @@ Simple Portals is a mod that adds constructable portals that allow intra- and in
 * Horizontal and vertical portals.
 * Old school address system using the corner blocks.
 * Item based power system.
+* In-game mod configuration.
 
 # Recipes
 
@@ -48,3 +49,9 @@ By default using a portal costs 1 power and portals can store up to 64 power. Bo
 
 ![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/simpleportalspower.png)
 ![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/powergauge.png)
+
+## Ingame Config UI
+
+Use the slash command "/sportals config" to show the ingame configuration UI.
+
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/ingame_config_ui.png)

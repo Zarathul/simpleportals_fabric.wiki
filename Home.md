@@ -14,10 +14,13 @@ Simple Portals is a mod that adds constructable portals that allow intra- and in
 Default recipes can be changed using data packs.
 
 Portal Frame (obsidian, lapis lazuli, ender pearl)
+![](https://raw.githubusercontent.com/Zarathul/mcmodwikis/master/simpleportals/portalframerecipe.png?token=ABPRMTC64M3W3VVEMLDXROLAABCWY)
 
 Power Gauge (portal frame, redstone)
+![](https://raw.githubusercontent.com/Zarathul/mcmodwikis/master/simpleportals/portalgaugerecipe.png?token=ABPRMTBQ4CMRQZVK5M7NIDTAABC2E)
 
 Portal Activator (emerald, eye of ender, gold ingot)
+![](https://raw.githubusercontent.com/Zarathul/mcmodwikis/master/simpleportals/portalactivatorrecipe.png?token=ABPRMTCMHIXG4NBYQWRWGO3AABC4C)
 
 # Mechanics
 

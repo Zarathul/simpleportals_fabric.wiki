@@ -32,8 +32,8 @@ Portal Activator (emerald, eye of ender, gold ingot)
 The portal is constructed similar to the nether portal. It needs to be rectangular and can be of any size between 3x3 and 7x7 (intermediate sizes like 3x6 also work). The 4 corners of the portal must be filled with any combination of simple blocks (non-tileentity). These 4 blocks represent the portals address. To activate the portal right click with the portal activator on any of the inner faces of the portal frame (just like you would with flint and steel and the nether portal). The portal activator can also be used by a dispenser. The dispenser must face the block in front of any of the inner faces of the portal frame.
 
 ![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/standingportal.png)
-![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/simpleportals/lyingportal.png)
-![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/simpleportals/dispenseractivation.png)
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/lyingportal.png)
+![](https://github.com/Zarathul/mcmodwikis/blob/master/simpleportals/dispenseractivation.png)
 
 ## Addresses
 
